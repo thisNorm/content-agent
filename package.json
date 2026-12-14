@@ -17,18 +17,18 @@
   "type": "commonjs",
   "private": true,
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
-    "@google/genai": "^3.6.1",
-    "@notionhq/client": "^5.32.0",
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@google/genai": "^3.9.0",
+    "@notionhq/client": "^5.35.0",
     "dotenv": "^18.0.10",
-    "marked": "^18.3.0",
-    "playwright": "^1.65.1",
-    "sharp": "^0.35.5",
+    "marked": "^18.4.1",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
     "twitter-api-v2": "^1.31.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
